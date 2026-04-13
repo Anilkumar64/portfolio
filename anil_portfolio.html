@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Vennapureddy Anil Kumar, a C++ Systems Engineer specializing in Linux, Networking, and Security.">
+  <meta name="theme-color" content="#0a0a0f">
+  <title>Anil Kumar — C++ Systems Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="#" class="nav-logo">AK.sys</a>
+    <div class="nav-links">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-glow2"></div>
+      <div class="hero-content">
+        <div class="hero-tag">Available for opportunities</div>
+        <h1>
+          <span class="name-line">Vennapureddy</span>
+          <span class="name-line">Anil <span class="accent-word">Kumar</span></span>
+        </h1>
+        <p class="hero-subtitle">
+          C++ Systems Engineer · Linux · Networking · Security<br>
+          Building high-performance system-level software that operates where most developers don't go.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">C++20</div>
+          <div class="stat-label">Core Stack</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">IDS</div>
+          <div class="stat-label">Flagship Build</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">Skills</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card sys">
+          <div class="skill-card-title">Systems Programming</div>
+          <div class="skill-tags">
+            <span class="tag highlight">C++20</span>
+            <span class="tag">Linux System Programming</span>
+            <span class="tag">POSIX APIs</span>
+            <span class="tag">Multithreading</span>
+            <span class="tag">Concurrency</span>
+            <span class="tag">RAII / Memory Management</span>
+          </div>
+        </div>
+        <div class="skill-card net">
+          <div class="skill-card-title">Networking</div>
+          <div class="skill-tags">
+            <span class="tag highlight">TCP/IP</span>
+            <span class="tag">Socket Programming</span>
+            <span class="tag">libpcap</span>
+            <span class="tag">Packet Analysis</span>
+            <span class="tag">Network Traffic Analysis</span>
+          </div>
+        </div>
+        <div class="skill-card sec">
+          <div class="skill-card-title">Security & Detection</div>
+          <div class="skill-tags">
+            <span class="tag highlight">IDS</span>
+            <span class="tag">DoS / SYN Flood Detection</span>
+            <span class="tag">Port Scan Detection</span>
+            <span class="tag">Anomaly Detection</span>
+          </div>
+        </div>
+        <div class="skill-card ml">
+          <div class="skill-card-title">Machine Learning</div>
+          <div class="skill-tags">
+            <span class="tag highlight">Python</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">Isolation Forest</span>
+            <span class="tag">One-Class SVM</span>
+            <span class="tag">Feature Engineering</span>
+          </div>
+        </div>
+        <div class="skill-card web">
+          <div class="skill-card-title">Backend / Web</div>
+          <div class="skill-tags">
+            <span class="tag highlight">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">React</span>
+            <span class="tag">MERN Stack</span>
+          </div>
+        </div>
+        <div class="skill-card sys">
+          <div class="skill-card-title">Kernel & Low-Level</div>
+          <div class="skill-tags">
+            <span class="tag highlight">Linux Kernel Modules</span>
+            <span class="tag">gdb</span>
+            <span class="tag">valgrind</span>
+            <span class="tag">System-Level Debugging</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-list">
+
+        <div class="project-card">
+          <div>
+            <div class="project-num">PROJECT_01</div>
+            <div class="project-title">Intelligent Intrusion Detection System</div>
+            <p class="project-desc">
+              Real-time hybrid IDS combining rule-based and ML-based anomaly detection. Processes live packet streams
+              via
+              libpcap with no storage overhead. Detects SYN floods, port scans, and unknown behavioral threats using
+              Isolation Forest and One-Class SVM. Multi-threaded architecture ensures low latency at high packet rates.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">C++20</span>
+              <span class="stack-tag">libpcap</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">scikit-learn</span>
+              <span class="stack-tag">Multithreading</span>
+              <span class="stack-tag">Linux</span>
+            </div>
+          </div>
+          <div class="project-badge">Flagship</div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <div class="project-num">PROJECT_02</div>
+            <div class="project-title">Kernel Traffic Analyzer</div>
+            <p class="project-desc">
+              Kernel-level traffic analyzer integrated directly with the Linux networking stack. Hooks into packet flow
+              inside the kernel, extracts metadata, and sends data to user-space for deep analysis — bypassing the
+              latency
+              and visibility limitations of user-space tools.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">C</span>
+              <span class="stack-tag">Linux Kernel Modules</span>
+              <span class="stack-tag">Netfilter</span>
+              <span class="stack-tag">sk_buff</span>
+            </div>
+          </div>
+          <div class="project-badge">Kernel</div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <div class="project-num">PROJECT_03</div>
+            <div class="project-title">TCP Socket Communication System</div>
+            <p class="project-desc">
+              Client-server communication system built from scratch using TCP sockets. Implements concurrent connection
+              handling, efficient data transmission, and demonstrates deep understanding of the Linux networking
+              fundamentals underlying all modern network applications.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">C++</span>
+              <span class="stack-tag">Linux Sockets</span>
+              <span class="stack-tag">POSIX</span>
+              <span class="stack-tag">TCP/IP</span>
+            </div>
+          </div>
+          <div class="project-badge">Networking</div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <div class="project-num">PROJECT_04</div>
+            <div class="project-title">e-Governance Hub</div>
+            <p class="project-desc">
+              Full-stack centralized platform for managing public services. Features user authentication, service
+              request
+              management, and status tracking — demonstrating full-stack proficiency from REST API design to responsive
+              frontend delivery.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">MongoDB</span>
+              <span class="stack-tag">Express.js</span>
+              <span class="stack-tag">React</span>
+              <span class="stack-tag">Node.js</span>
+            </div>
+          </div>
+          <div class="project-badge">Full-Stack</div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <div class="project-num">PROJECT_05</div>
+            <div class="project-title">e-Learning Platform</div>
+            <p class="project-desc">
+              MERN stack e-learning platform with course management, user authentication, and structured learning
+              modules.
+              Developed core application features and backend APIs from design to deployment.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">MongoDB</span>
+              <span class="stack-tag">Express.js</span>
+              <span class="stack-tag">React</span>
+              <span class="stack-tag">Node.js</span>
+            </div>
+          </div>
+          <div class="project-badge">Full-Stack</div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">About</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm <strong>Vennapureddy Anil Kumar</strong>, a systems engineer based in Mancherial, Telangana — obsessed
+            with the layers of software most people never touch.
+          </p>
+          <p>
+            My work lives at the boundary of <strong>C++, Linux, and real-time networking</strong>. I built a
+            production-grade hybrid IDS that combines rule-based packet analysis with ML anomaly detection — running in
+            real-time, at the kernel boundary, with no storage overhead.
+          </p>
+          <p>
+            I care deeply about <strong>performance, correctness, and security</strong>. Whether it's multi-threaded
+            packet processing or kernel module development, I'm drawn to problems that demand precision.
+          </p>
+          <p>
+            Currently seeking roles in <strong>Systems Engineering, Backend Engineering, or Networking
+              Engineering</strong> where I can build things that actually matter.
+          </p>
+        </div>
+        <div class="about-photo">
+          <label for="profile-upload" class="photo-frame" tabindex="0" role="button" aria-label="Upload profile photo">
+            <input type="file" id="profile-upload" accept="image/*" style="display: none;">
+            <div class="photo-icon">👤</div>
+            <span>ADD YOUR PHOTO</span>
+            <span style="font-family:'Space Mono',monospace;font-size:0.65rem;opacity:0.5">click to upload</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Contact</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Let's build something serious.</h3>
+          <p>Open to full-time roles, internships, and interesting problems in systems, networking, and security
+            engineering.</p>
+          <div class="contact-links">
+            <a href="mailto:vennapureddyanil456@gmail.com" class="contact-link">
+              <div>
+                <span class="contact-link-label">Email</span>
+                vennapureddyanil456@gmail.com
+              </div>
+            </a>
+            <a href="https://github.com/Anilkumar64" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <div>
+                <span class="contact-link-label">GitHub</span>
+                github.com/Anilkumar64
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/vennapu-reddy-anil-kumar-8782a521a" target="_blank"
+              rel="noopener noreferrer" class="contact-link">
+              <div>
+                <span class="contact-link-label">LinkedIn</span>
+                vennapu-reddy-anil-kumar
+              </div>
+            </a>
+            <a href="#about" class="contact-link">
+              <div>
+                <span class="contact-link-label">Location</span>
+                Mancherial, Telangana, India
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="open-to">
+          <div class="open-to-title">Open to</div>
+          <ul class="role-list">
+            <li>Systems Engineer</li>
+            <li>Backend Engineer</li>
+            <li>Networking Engineer</li>
+            <li>Security / IDS Engineer</li>
+            <li>Embedded / Kernel Developer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Vennapureddy Anil Kumar · 2026</p>
+    <p>Built with precision · C++ Systems Engineer</p>
+  </footer>
+
+</body>
+
+</html>
